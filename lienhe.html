@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Trần Hải Ninh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="brand-row">
+                <div class="site-title">Trần Hải Ninh</div>
+            </div>
+            <nav>
+                <a href="index.html" class="">Bản thân</a>
+                <a href="truongcu.html" class="">Trường cũ</a>
+                <a href="giadinh.html" class="">Gia đình</a>
+                <a href="sothich.html" class="">Sở thích</a>
+                <a href="muctieu.html" class="">Mục tiêu</a>
+                <a href="lienhe.html" class="active">Liên hệ</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Liên hệ với mình</h1>
+            <p>
+                Nếu thầy cô và các bạn muốn trao đổi về học tập, làm đồ án nhóm ngành Công nghệ thông tin hoặc đơn giản là kết bạn giao lưu, đừng ngần ngại liên hệ với mình qua các kênh dưới đây nhé!
+            </p>
+
+            <h2>1. Thông tin kết nối trực tiếp</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <span class="contact-label">Email cá nhân</span>
+                    <strong>tranhaininh.it@gmail.com</strong>
+                    <p>Phản hồi trong vòng 24 giờ</p>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">Điện thoại / Zalo</span>
+                    <strong>09xx xxx xxx</strong>
+                    <p>Liên hệ trực tiếp hoặc nhắn tin Zalo</p>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">Mạng xã hội</span>
+                    <strong>facebook.com/tranhaininh</strong>
+                    <p>Kết nối và trò chuyện hằng ngày</p>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">Đơn vị học tập</span>
+                    <strong>Khoa CNTT – ĐH Hải Phòng</strong>
+                    <p>MSSV: 233148201140</p>
+                </div>
+            </div>
+
+            <h2>2. Gửi lời nhắn nhanh</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="senderName">Họ và tên của bạn</label>
+                        <input type="text" id="senderName" name="senderName" placeholder="Nhập họ và tên..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderEmail">Email hoặc Số điện thoại</label>
+                        <input type="text" id="senderEmail" name="senderEmail" placeholder="Nhập email hoặc SĐT..." required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Chủ đề liên hệ</label>
+                    <select id="subject" name="subject">
+                        <option value="hoctap">Trao đổi bài tập / Đồ án nhóm</option>
+                        <option value="giaoluu">Kết bạn / Giao lưu</option>
+                        <option value="gopy">Góp ý cho trang web</option>
+                        <option value="khac">Nội dung khác</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Nội dung lời nhắn</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Viết lời nhắn gửi tới mình tại đây..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Gửi lời nhắn</button>
+                <div class="form-feedback" id="formFeedback" hidden>
+                    Cảm ơn bạn đã gửi lời nhắn! Mình đã ghi nhận thông tin và sẽ phản hồi lại sớm nhất có thể.
+                </div>
+            </form>
+
+            <div class="note-quote">
+                “Rất vui được kết nối, học hỏi và đồng hành cùng thầy cô và các bạn trên chặng đường phía trước!”
+            </div>
+        </main>
+
+        <footer>
+            Trần Hải Ninh 
+            <br>
+            • Ngày sinh: 01/10/2005 
+            <br>
+            • MSSV: 233148201140 
+            <br>
+            • Trường Đại học Hải Phòng
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const feedback = document.getElementById('formFeedback');
+            feedback.hidden = false;
+            this.reset();
+        });
+    </script>
+</body>
+</html>
